@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Happy Birthday Salo</title>
+    <title>Document</title>
     <style> 
 * {
   box-sizing: border-box;
@@ -15,6 +15,16 @@ body {
   display: flex;
   justify-content: center;
 }
+
+.instruction-text {
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 12px;
+  font-size: 14px;
+  cursor: default;
+}
+
 
 .daz-gift-box {
   position: relative;
@@ -228,6 +238,7 @@ body {
 
 </head>
 <body>
+  <div style="display:flex; flex-direction:column; align-items:center;">
   <div class="daz-gift-box">
   <div class="center-rose-line" aria-hidden="true"></div>
   <div class="gift-box-wrapper">
@@ -239,12 +250,15 @@ body {
   </div>
 </div>
 
+<div id="instruction" class="instruction-text">ყუთზე დააჭირე ✨</div>
+
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
 <script> 
     $(".daz-gift-box").on("click", function () {
   if (!$(this).hasClass("clicked")) {
     $(this).addClass("clicked");
+    $('#instruction').hide();
   } else {
     return;
   }
